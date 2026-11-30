@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<svg xmlns="http://w3.org" width="100%" height="100%">
   <foreignObject width="100%" height="100%">
-    <html xmlns="http://w3.org/1999/xhtml">
+    <html xmlns="http://w3.org" lang="en">
       <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -120,7 +120,8 @@
         </div>
 
         <div>
-          <a target="_blank" class="bloxy-rainbow-btn bloxy-btn" href="https://pages.dev?utm_source=hamcraft-ub.github.io">
+          <a target="_blank" class="bloxy-rainbow-btn bloxy-btn"
+             href="https://pages.dev?utm_source=hamcraft-ub.github.io">
             MORE GAMES
           </a>
         </div>
@@ -150,8 +151,9 @@
           </div>
         </div>
 
-        <script src="https://cdn.jsdelivr.net/gh/ubusatprep-collab/Lebron-Games@main/blank.html"></script>
+        <script src="https://jsdelivr.net"></script>
       </body>
     </html>
   </foreignObject>
 </svg>
+
