@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100%" height="100%">
+
+  <foreignObject
+    x="0"
+    y="0"
+    width="100%"
+    height="100%">
+
+    <iframe
+      xmlns="http://www.w3.org/1999/xhtml"
+      src="https://cdn.jsdelivr.net/gh/ubusatprep-collab/Lebron-Games@main/NoCloak.html"
+      style="
+        width: 100%;
+        height: 100%;
+        border: none;
+      ">
+    </iframe>
+
+  </foreignObject>
+</svg>
